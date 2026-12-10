@@ -1,0 +1,254 @@
+:root {
+    color-scheme: light;
+    font-family: Inter, "Segoe UI", Arial, sans-serif;
+    color: #172033;
+    background: #f3f6fc;
+    font-synthesis: none;
+    text-rendering: optimizeLegibility;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    min-width: 320px;
+    min-height: 100vh;
+    margin: 0;
+    background:
+        radial-gradient(ellipse at 15% 15%, rgba(114, 132, 255, 0.16), transparent 35%),
+        radial-gradient(ellipse at 85% 85%, rgba(54, 193, 184, 0.12), transparent 35%),
+        #f3f6fc;
+}
+
+.page {
+    display: flex;
+    min-height: 100vh;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 48px 20px 24px;
+}
+
+.card {
+    width: min(100%, 460px);
+    padding: 40px;
+    border: 1px solid rgba(226, 231, 242, 0.9);
+    border-radius: 24px;
+    background: rgba(255, 255, 255, 0.94);
+    box-shadow: 0 24px 70px rgba(37, 54, 94, 0.12);
+}
+
+.brand-mark,
+.result-mark {
+    display: grid;
+    width: 52px;
+    height: 52px;
+    place-items: center;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #5b68ed, #7d58d8);
+    box-shadow: 0 8px 18px rgba(91, 104, 237, 0.24);
+    color: #fff;
+    font-size: 24px;
+    font-weight: 750;
+}
+
+.result-mark {
+    background: linear-gradient(135deg, #18a999, #48c5a5);
+    box-shadow: 0 8px 18px rgba(24, 169, 153, 0.2);
+}
+
+.eyebrow {
+    margin: 28px 0 8px;
+    color: #6672df;
+    font-size: 11px;
+    font-weight: 750;
+    letter-spacing: 1.5px;
+}
+
+h1 {
+    margin: 0;
+    color: #172033;
+    font-size: clamp(26px, 6vw, 32px);
+    letter-spacing: -0.8px;
+    line-height: 1.2;
+}
+
+.intro {
+    margin: 12px 0 28px;
+    color: #778198;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.payment-form {
+    display: grid;
+    gap: 20px;
+}
+
+.field {
+    display: grid;
+    gap: 9px;
+}
+
+.field label {
+    color: #35405a;
+    font-size: 13px;
+    font-weight: 650;
+}
+
+.amount-input {
+    display: flex;
+    align-items: center;
+    border: 1px solid #dfe4ef;
+    border-radius: 12px;
+    background: #fff;
+    transition: border-color 160ms ease, box-shadow 160ms ease;
+}
+
+.amount-input input,
+.field select {
+    width: 100%;
+    min-height: 52px;
+    border: 1px solid #dfe4ef;
+    border-radius: 12px;
+    background: #fff;
+    color: #172033;
+    font: inherit;
+    font-size: 15px;
+}
+
+.amount-input input {
+    min-width: 0;
+    border: 0;
+    outline: none;
+    padding: 0 15px;
+}
+
+.amount-input:focus-within,
+.field select:focus {
+    border-color: #727ded;
+    box-shadow: 0 0 0 4px rgba(114, 125, 237, 0.12);
+    outline: none;
+}
+
+.amount-input input:focus {
+    box-shadow: none;
+}
+
+.amount-input input::placeholder {
+    color: #aab2c2;
+}
+
+.amount-input span {
+    padding: 0 15px;
+    color: #8a93a7;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.field select {
+    padding: 0 14px;
+    cursor: pointer;
+}
+
+.payment-form button,
+.back-button {
+    display: flex;
+    min-height: 52px;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    border: 0;
+    border-radius: 12px;
+    background: linear-gradient(105deg, #5c6bed, #765bdc);
+    box-shadow: 0 10px 20px rgba(91, 104, 237, 0.22);
+    color: #fff;
+    font: inherit;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    cursor: pointer;
+    transition: transform 160ms ease, box-shadow 160ms ease;
+}
+
+.payment-form button:hover,
+.back-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 14px 24px rgba(91, 104, 237, 0.28);
+}
+
+.payment-form button:focus-visible,
+.back-button:focus-visible {
+    outline: 3px solid rgba(91, 104, 237, 0.35);
+    outline-offset: 3px;
+}
+
+.secure-note {
+    margin: 22px 0 0;
+    color: #8992a5;
+    font-size: 12px;
+    text-align: center;
+}
+
+.secure-note span {
+    margin-right: 5px;
+    color: #29ad8d;
+    font-size: 10px;
+}
+
+.result-card {
+    text-align: center;
+}
+
+.result-card .result-mark {
+    margin: 0 auto;
+}
+
+.result-card .eyebrow {
+    margin-top: 24px;
+}
+
+.result-message {
+    margin: 20px 0 26px;
+    padding: 16px;
+    border: 1px solid #e8ebf3;
+    border-radius: 12px;
+    background: #f8f9fd;
+    color: #45506a;
+    font-size: 15px;
+    line-height: 1.6;
+}
+
+.back-button {
+    width: 100%;
+}
+
+footer {
+    margin-top: 22px;
+    color: #8a93a7;
+    font-size: 12px;
+    text-align: center;
+}
+
+@media (max-width: 480px) {
+    .page {
+        padding: 24px 14px;
+    }
+
+    .card {
+        padding: 30px 24px;
+        border-radius: 20px;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        scroll-behavior: auto !important;
+        transition-duration: 0.01ms !important;
+    }
+}
